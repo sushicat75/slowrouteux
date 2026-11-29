@@ -17,10 +17,10 @@
     "vite": "8.3.8"
   },
   "dependencies": {
+    "simpledotcss": "2.3.7",
     "gatelogue-types": "3.1.5",
     "jquery": "4.1.0",
-    "select2": "4.1.1",
-    "simpledotcss": "2.3.7",
+    "select2": "4.2.0",
     "@sqlite.org/sqlite-wasm": "3.53.0-build1"
   }
 }
