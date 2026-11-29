@@ -18,11 +18,8 @@ importers:
         specifier: 4.1.0
         version: 4.1.0
       select2:
-        specifier: 4.1.1
-        version: 4.1.1
-      simpledotcss:
-        specifier: 2.3.7
-        version: 2.3.7
+        specifier: 4.2.0
+        version: 4.2.0
     devDependencies:
       '@types/jquery':
         specifier: 4.0.1
@@ -39,6 +36,9 @@ importers:
       vite:
         specifier: 8.3.8
         version: 8.3.8
+      simpledotcss:
+        specifier: 2.3.7
+        version: 2.3.7
 
 packages:
 
@@ -430,11 +430,8 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
-  select2@4.1.1:
-    resolution: {integrity: sha512-kufep72db0ibLV8V/BI7uLT4vb1LPn29tYFtH2Y0TIqgimYwbj9NBw5nzTa9j1spBoABio6MlVcupxfWvoGMPA==}
-
-  simpledotcss@2.3.7:
-    resolution: {integrity: sha512-Ag3TpigN7725AnvgwyGkErd50SuYmlDQRU+9LLNHUIK8T4DUEWPHut6GpD1ivxARrBd8eYGTL8vzKazVFYUpQg==}
+  select2@4.2.0:
+    resolution: {integrity: sha512-wptq1br36O1UHPyXR2QTyqzyCcLUhYy90c+iFNMaotP7raeVAsUQdbHObikYOwC+mHU1hoVFIJwJTagly115TQ==}
 
   source-map-js@1.2.4:
     resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
@@ -749,9 +746,7 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.2.19
       '@rolldown/binding-win32-x64-msvc': 1.2.19
 
-  select2@4.1.1: {}
-
-  simpledotcss@2.3.7: {}
+  select2@4.2.0: {}
 
   source-map-js@1.2.4: {}
 
