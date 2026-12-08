@@ -28,7 +28,7 @@ jobs:
       - run: |
           git config --global url."https://github.com/".insteadOf git@github.com:
           git config --global url."https://".insteadOf git://
-      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm install --frozen-lockfile
       - run: pnpm build --base=/slowrouteux/
       - run: cd dist; echo > .nojekyll; cd ..
       - name: Deploy
