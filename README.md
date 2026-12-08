@@ -1,6 +1,6 @@
 # slowrouteux
 
-[![Sync from upstream](https://github.com/sushicat75/slowrouteux/actions/workflows/upstream-autosync.yml/badge.svg)](https://github.com/sushicat75/slowrouteux/actions/workflows/upstream-autosync.yml)
+[![Dependabot](https://github.com/sushicat75/slowrouteux/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/sushicat75/slowrouteux/actions/workflows/dependabot/dependabot-updates)
 [![Build and deployment](https://github.com/sushicat75/slowrouteux/actions/workflows/pages.yml/badge.svg)](https://github.com/sushicat75/slowrouteux/actions/workflows/pages.yml)
 
 A UI/UX focused redesign of [slowroute](https://mrt-map.github.io/slowroute), a navigator for the [Minecart Rapid Transit server](https://minecartrapidtransit.net) powered by TypeScript. Data comes from [gatelogue](https://github.com/mrt-map/gatelogue). Thanks to Kev Quirk for [simple.css](simplecss.org).
