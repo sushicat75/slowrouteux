@@ -65,12 +65,12 @@ function displayNode(node: Node | ID) {
     node instanceof AirAirport
       ? [node.code, node.names]
       : node instanceof BusStop ||
-        node instanceof SeaStop ||
-        node instanceof RailStation
+          node instanceof SeaStop ||
+          node instanceof RailStation
         ? [node.codes, node.name ?? ""]
         : node instanceof BusLine ||
-          node instanceof SeaLine ||
-          node instanceof RailLine
+            node instanceof SeaLine ||
+            node instanceof RailLine
           ? [node.code, node.name ?? ""]
           : node instanceof SpawnWarp
             ? ["", node.name]
@@ -213,12 +213,7 @@ function distance(from: [number, number] | null, to: [number, number] | null) {
 }
 
 type LocatedNodes =
-  | AirAirport
-  | BusStop
-  | SeaStop
-  | RailStation
-  | SpawnWarp
-  | Town;
+  AirAirport | BusStop | SeaStop | RailStation | SpawnWarp | Town;
 function dijkstra(from: LocatedNodes, to: LocatedNodes): string[] {
   const q: ID[] = [from.i];
 
@@ -252,7 +247,8 @@ function dijkstra(from: LocatedNodes, to: LocatedNodes): string[] {
         if (text) output.push(text());
       }
       output.push(`Estimated time: ~${Math.round(cost)} seconds`);
-      if (!to.coordinates) output.push("WARNING! The destination has unknown coordinates!");
+      if (!to.coordinates)
+        output.push("WARNING! The destination has unknown coordinates!");
       if (!from.coordinates)
         output.push("WARNING! The origin has unknown coordinates!");
       return output.reverse();
@@ -350,7 +346,7 @@ function dijkstra(from: LocatedNodes, to: LocatedNodes): string[] {
               cost +
               (aircraftMode === "traincarts plane"
                 ? distance(airport.coordinates, toAirport.coordinates) /
-                CONFIG.TRAINCART_MPS
+                  CONFIG.TRAINCART_MPS
                 : CONFIG.WARP_COST), // todo flight duration
             text: () =>
               (node.code !== null ? `At Gate ${node.code} t` : "T") +
@@ -422,7 +418,7 @@ function dijkstra(from: LocatedNodes, to: LocatedNodes): string[] {
               (connDuration ??
                 (lineMode === "traincarts"
                   ? distance(stop.coordinates, toStop.coordinates) /
-                  CONFIG.TRAINCART_MPS
+                    CONFIG.TRAINCART_MPS
                   : CONFIG.WARP_COST)),
             text: () =>
               `Board the ${company.name} ${displayNode(lineI)} ${label}to ${displayNode(toStop)}`,
@@ -495,7 +491,7 @@ function dijkstra(from: LocatedNodes, to: LocatedNodes): string[] {
               (connDuration ??
                 (lineMode === "traincarts ferry"
                   ? distance(stop.coordinates, toStop.coordinates) /
-                  CONFIG.TRAINCART_MPS
+                    CONFIG.TRAINCART_MPS
                   : CONFIG.WARP_COST)),
             text: () =>
               `Board the ${company.name} ${displayNode(lineI)} ${label}to ${displayNode(toStop)}`,
@@ -581,12 +577,12 @@ function dijkstra(from: LocatedNodes, to: LocatedNodes): string[] {
               (connDuration ??
                 (lineMode === "traincarts" || lineMode == "vehicles"
                   ? distance(station.coordinates, toStation.coordinates) /
-                  (lineLocal
-                    ? CONFIG.TRAINCART_LOCAL_MPS
-                    : CONFIG.TRAINCART_MPS)
+                    (lineLocal
+                      ? CONFIG.TRAINCART_LOCAL_MPS
+                      : CONFIG.TRAINCART_MPS)
                   : lineMode === "cart"
                     ? distance(station.coordinates, toStation.coordinates) /
-                    CONFIG.CART_MPS
+                      CONFIG.CART_MPS
                     : CONFIG.WARP_COST)),
             text: () =>
               `Board the ${company.name} ${displayNode(lineI)} ${label}to ${displayNode(toStation)}`,

@@ -1,9 +1,11 @@
 # Third party licenses
+
 These are licenses for other software that is used in this project.
 
 ## Simple.css by Kev Quirk
-* Project: simplecss.org
-* License: 
+
+- Project: simplecss.org
+- License:
 
 MIT License
 
@@ -26,4 +28,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
