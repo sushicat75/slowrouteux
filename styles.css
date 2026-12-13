@@ -6,11 +6,11 @@ fieldset {
   display: flex;
   align-items: center;
   width: max-content;
-  margin: 20px auto 0; /* Pushes the ENTIRE row (image + text) down from the top */
+  margin: 20px auto 0;
 }
 
 .title-box h1 {
-  margin: 0 0 0 10px; /* Keeps text tight next to the image with no individual top push */
+  margin: 0 0 0 10px;
   display: inline;
 }
 
