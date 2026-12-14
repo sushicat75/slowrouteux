@@ -15,11 +15,11 @@
     "@types/select2": "4.0.63",
     "prettier": "3.10.2",
     "typescript": "7.0.2",
-    "vite": "8.4.1"
+    "vite": "8.4.2"
   },
   "dependencies": {
     "@sqlite.org/sqlite-wasm": "3.53.0-build1",
-    "gatelogue-types": "3.1.5",
+    "gatelogue-types": "3.1.6",
     "jquery": "4.1.0",
     "select2": "4.2.0",
     "simpledotcss": "2.3.7"
