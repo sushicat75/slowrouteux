@@ -1,0 +1,46 @@
+fieldset {
+  min-width: 0;
+  width: 100%;
+}
+
+.title-box {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  margin: 20px auto 0;
+}
+
+.title-box h1 {
+  margin: 0 0 0 10px;
+  display: inline;
+}
+
+.title-box img {
+  width: 50px;
+  height: auto;
+}
+
+#to-random,
+#from-random {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  vertical-align: middle;
+}
+
+#to-random img,
+#from-random img {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  opacity: 1;
+  transform: translateY(1px);
+  transition: transform 0.5s ease;
+}
+
+#to-random:hover img,
+#from-random:hover img {
+  transform: translateY(1px) rotate(360deg);
+}
