@@ -37,10 +37,19 @@ fieldset {
   margin: 0;
   opacity: 1;
   transform: translateY(1px);
-  transition: transform 0.5s ease;
 }
 
-#to-random:hover img,
-#from-random:hover img {
-  transform: translateY(1px) rotate(360deg);
+#to-random img.spinning,
+#from-random img.spinning {
+  animation: random-spin 0.5s ease;
+}
+
+@keyframes random-spin {
+  from {
+    transform: translateY(1px) rotate(0deg);
+  }
+
+  to {
+    transform: translateY(1px) rotate(360deg);
+  }
 }

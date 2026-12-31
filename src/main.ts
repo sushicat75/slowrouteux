@@ -135,8 +135,24 @@ function randomDest(field: HTMLSelectElement) {
   field.value = option.value;
   $(field).select2();
 }
-htmlFromRandom.addEventListener("click", () => randomDest(htmlFrom));
-htmlToRandom.addEventListener("click", () => randomDest(htmlTo));
+
+function spinRandomIcon(button: HTMLButtonElement) {
+  const icon = button.querySelector("img");
+  if (!icon) return;
+
+  icon.classList.remove("spinning");
+  void icon.offsetWidth;
+  icon.classList.add("spinning");
+}
+
+htmlFromRandom.addEventListener("click", () => {
+  spinRandomIcon(htmlFromRandom);
+  randomDest(htmlFrom);
+});
+htmlToRandom.addEventListener("click", () => {
+  spinRandomIcon(htmlToRandom);
+  randomDest(htmlTo);
+});
 randomDest(htmlFrom);
 randomDest(htmlTo);
 
